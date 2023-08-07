@@ -44,3 +44,4 @@ Gemini uses a deep learning model that combines Convolutional Neural Network (CN
 
 For more details: [Web-Vuln-Detection-Predict](https://github.com/noobpk/Web-Vuln-Detection-Predict)
 
+## [Protect Against](https://github.com/noobpk/gemini-self-protector/wiki/Protect-Against)
